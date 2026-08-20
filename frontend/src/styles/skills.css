@@ -1,0 +1,110 @@
+.skills-section {
+  background-color: var(--bg-secondary);
+  padding: 80px 24px;
+}
+
+.skills-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.skills-card {
+  background-color: var(--bg-card);
+  padding: 36px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+.skills-content .animated-heading {
+  font-size: 2.4rem;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  border-left: 4px solid var(--accent);
+  padding-left: 16px;
+}
+
+.skills-para {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.skills-card1 {
+  background-color: var(--bg-card);
+  padding: 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.skills-card1:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent);
+}
+
+.skills-card1 h2 {
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  letter-spacing: 0.3px;
+}
+
+.skills-card1 ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills-card1 ul li {
+  background-color: var(--accent-glow);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.skills-card1 ul li:hover {
+  background-color: var(--accent);
+  color: #0f0f1a;
+}
+
+@media (max-width: 768px) {
+  .skills-section { padding: 60px 16px; }
+
+  .skills-content .animated-heading {
+    font-size: 1.8rem;
+  }
+
+  .skills-card { padding: 24px; }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills-section { padding: 48px 12px; }
+}
+
+/* Theme transition */
+.skills-section, .skills-card, .skills-card1 {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
