@@ -24,26 +24,39 @@ function Skills() {
   const skillCards = [
     {
       title: 'Programming Languages',
-      items: ['C', 'Java', 'JavaScript', 'Python', 'HTML', 'CSS'],
+      items: ['HTML5', 'CSS3', 'JavaScript', 'Java', 'C', 'Python', 'PHP'],
     },
     {
-      title: 'Web Development Technologies',
-      items: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'PHP', 'MySQL'],
+      title: 'Frameworks & Libraries',
+      items: ['React.js', 'Node.js', 'Express.js', 'Bootstrap'],
+    },
+    {
+      title: 'Databases',
+      items: ['MongoDB', 'MySQL'],
+    },
+    {
+      title: 'Tools & Platforms',
+      items: ['GitHub', 'AWS', 'Google Cloud'],
+    },
+    {
+      title: 'Core Concepts',
+      items: [
+        'Data Structures & Algorithms',
+        'Object-Oriented Programming (OOP)',
+        'Database Management Systems (DBMS)',
+      ],
     },
     {
       title: 'Soft Skills',
       items: [
-        'Adaptability',
-        'Communication',
+        'Verbal Communication',
+        'Written Communication',
+        'Problem Solving',
         'Teamwork',
         'Time Management',
+        'Collaboration',
         'Leadership',
-        'Problem Solving',
       ],
-    },
-    {
-      title: 'Languages',
-      items: ['English (Fluent)', 'Hindi (Fluent)', 'Marathi (Fluent)', 'Sanskrit (Fluent)'],
     },
   ];
 
@@ -51,12 +64,13 @@ function Skills() {
     <motion.section
       className="skills-section"
       id="skills"
+      style={{ scrollMarginTop: '72px' }}
       variants={containerVariants}
       initial="hidden"
-      animate="visible"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.15 }}
     >
       <div className="skills-container">
-        {/* Intro Card */}
         <motion.div className="skills-card" variants={cardVariants}>
           <div className="skills-content">
             <Typing text="My Skills"/>
@@ -68,8 +82,6 @@ function Skills() {
             </p>
           </div>
         </motion.div>
-
-        {/* Skills Grid */}
         <motion.div className="skills-grid" variants={containerVariants}>
           {skillCards.map((card, index) => (
             <motion.div

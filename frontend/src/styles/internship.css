@@ -1,0 +1,384 @@
+/* ── Section ─────────────────────────────────────────────────────────────── */
+.intern-section {
+  background-color: var(--bg-secondary);
+  padding: 80px 24px;
+  transition: background-color 0.3s ease;
+}
+
+.intern-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* ── Intro card ──────────────────────────────────────────────────────────── */
+.intern-intro {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-card);
+  transition: background-color 0.3s ease;
+}
+
+.intern-intro .animated-heading {
+  font-size: 2.4rem;
+  color: var(--text-primary);
+  border-left: 4px solid var(--accent);
+  padding-left: 16px;
+  margin-bottom: 16px;
+}
+
+/* Company / role meta line */
+.intern-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.intern-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  background-color: var(--accent-glow);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 20px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.intern-divider {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.intern-company {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.intern-summary {
+  font-size: 1.03rem;
+  color: var(--text-secondary);
+  line-height: 1.85;
+}
+
+.intern-summary strong {
+  color: var(--accent);
+}
+
+/* ── Section titles ──────────────────────────────────────────────────────── */
+.intern-section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.intern-section-title::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 20px;
+  background-color: var(--accent);
+  border-radius: 2px;
+}
+
+/* ── Tech stack grid ─────────────────────────────────────────────────────── */
+.intern-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.intern-tech-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.intern-tech-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-hover);
+}
+
+.intern-tech-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.intern-tech-icon {
+  width: 32px;
+  height: 32px;
+  background-color: var(--accent-glow);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.intern-tech-header h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.intern-tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.intern-tag {
+  padding: 3px 11px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  background-color: var(--bg-secondary);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.intern-tag:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background-color: var(--accent-glow);
+}
+
+/* ── Highlights grid ─────────────────────────────────────────────────────── */
+.intern-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.intern-highlight-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  cursor: default;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.intern-highlight-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-hover);
+}
+
+.intern-highlight-num {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--accent-glow);
+  line-height: 1;
+  margin-bottom: 10px;
+  /* subtle watermark effect */
+  background: linear-gradient(135deg, var(--accent) 0%, transparent 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.intern-highlight-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.intern-highlight-card p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ── Certificates row ────────────────────────────────────────────────────── */
+.intern-cert-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.intern-cert-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.intern-cert-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-hover);
+}
+
+.intern-cert-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.intern-cert-info {
+  flex: 1;
+}
+
+.intern-cert-info h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.intern-cert-info p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.intern-cert-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background-color: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.intern-cert-btn:hover {
+  background-color: var(--accent);
+  color: #0f0f1a;
+}
+
+.intern-cert-soon {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px dashed var(--border);
+  color: var(--text-muted);
+  border-radius: 8px;
+  font-size: 0.82rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── Lightbox ────────────────────────────────────────────────────────────── */
+.intern-lightbox {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 24px;
+}
+
+.intern-lightbox img {
+  max-width: 90vw;
+  max-height: 85vh;
+  border-radius: var(--radius-md);
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
+
+.intern-lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.intern-lightbox-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ── Responsive ──────────────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .intern-highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .intern-section { padding: 60px 16px; }
+
+  .intern-intro {
+    padding: 24px;
+  }
+
+  .intern-intro .animated-heading {
+    font-size: 1.8rem;
+  }
+
+  .intern-tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .intern-highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intern-cert-row {
+    grid-template-columns: 1fr;
+  }
+
+  .intern-cert-card {
+    flex-direction: column;
+  }
+
+  .intern-cert-btn,
+  .intern-cert-soon {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .intern-section { padding: 48px 12px; }
+
+  .intern-tech-grid {
+    grid-template-columns: 1fr;
+  }
+}

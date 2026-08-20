@@ -92,9 +92,11 @@ function Certification() {
     <motion.section
       className="cert-section"
       id="certifications"
+      style={{ scrollMarginTop: '72px' }}
       variants={containerVariants}
       initial="hidden"
-      animate="visible"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.1 }}
     >
       <div className="cert-container">
         <motion.div className="cert-intro" variants={cardVariants}>
